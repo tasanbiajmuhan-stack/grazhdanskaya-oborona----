@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steppe Routes — путешествия по Казахстану</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav">
+            <a class="logo" href="#">STEPPE<span>ROUTES</span></a>
+            <nav>
+                <a href="#tours">Направления</a>
+                <a href="#about">О нас</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <p class="eyebrow">ОТКРОЙ КАЗАХСТАН</p>
+                <h1>Путешествия,<br>которые запоминаются</h1>
+                <p class="hero-text">Горы, озёра и бескрайние степи. Выбери маршрут и отправляйся навстречу новым впечатлениям.</p>
+                <a class="button" href="#tours">Посмотреть туры</a>
+            </div>
+        </section>
+
+        <section class="section" id="tours">
+            <div class="container">
+                <p class="eyebrow">НАПРАВЛЕНИЯ</p>
+                <h2>Популярные места</h2>
+                <p class="section-intro">Несколько идей для следующего путешествия.</p>
+                <div class="tour-grid">
+                    <article class="tour-card">
+                        <div class="tour-image image-kolsai"><span>01</span></div>
+                        <div class="tour-info">
+                            <h3>Кольсайские озёра</h3>
+                            <p>Горные озёра, хвойные леса и красивые виды.</p>
+                            <div class="tour-bottom"><span>2 дня</span><strong>от 35 000 ₸</strong></div>
+                        </div>
+                    </article>
+                    <article class="tour-card">
+                        <div class="tour-image image-charyn"><span>02</span></div>
+                        <div class="tour-info">
+                            <h3>Чарынский каньон</h3>
+                            <p>Необычные скалы и прогулка по Долине замков.</p>
+                            <div class="tour-bottom"><span>1 день</span><strong>от 18 000 ₸</strong></div>
+                        </div>
+                    </article>
+                    <article class="tour-card">
+                        <div class="tour-image image-burabay"><span>03</span></div>
+                        <div class="tour-info">
+                            <h3>Бурабай</h3>
+                            <p>Сосновый лес, озёра и спокойный отдых на природе.</p>
+                            <div class="tour-bottom"><span>3 дня</span><strong>от 42 000 ₸</strong></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="container about-layout">
+                <div>
+                    <p class="eyebrow">О НАС</p>
+                    <h2>Показываем Казахстан с интересной стороны</h2>
+                </div>
+                <div>
+                    <p>Steppe Routes — учебный проект туристического агентства. Его идея проста: помочь путешественникам находить интересные места Казахстана и выбирать подходящие поездки.</p>
+                    <ul class="features">
+                        <li>Понятные описания маршрутов</li>
+                        <li>Разные варианты поездок</li>
+                        <li>Удобная информация для планирования</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="container contact-layout">
+                <div>
+                    <p class="eyebrow">СВЯЗАТЬСЯ С НАМИ</p>
+                    <h2>Планируем следующее путешествие?</h2>
+                    <p class="section-intro">Оставь свои данные, и мы свяжемся с тобой.</p>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <label for="name">Имя</label>
+                    <input id="name" type="text" placeholder="Как к вам обращаться?" required>
+                    <label for="email">Email</label>
+                    <input id="email" type="email" placeholder="example@mail.com" required>
+                    <button class="button" type="submit">Отправить заявку</button>
+                    <p id="formMessage" class="form-message"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a class="logo" href="#">STEPPE<span>ROUTES</span></a>
+            <p>© 2026 Steppe Routes. Учебный проект.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
